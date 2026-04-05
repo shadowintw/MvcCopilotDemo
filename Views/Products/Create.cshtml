@@ -1,0 +1,17 @@
+@model MvcCopilotDemo.Models.Product
+
+<h2>新增商品</h2>
+
+<form method="post">
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+    </div>
+    <div>
+        <label asp-for="Price"></label>
+        <input asp-for="Price" />
+    </div>
+    <div>
+        <button type="submit">Create</button>
+    </div>
+</form>
